@@ -121,8 +121,9 @@ $$\text{duty} = \frac{\text{pulseUs} \times \text{maxDuty}}{20000}$$
 ```cpp
 const uint32_t maxDuty = (1UL << PWM_RESOLUTION) - 1;
 return (uint32_t)((uint64_t)pulseUs * maxDuty / 20000);
+```
 
-## 5. GIẢI THÍCH CODE VÀ HÀM LEDC
+## 5. Giải thích code Và hàm ledc
 
 Code sử dụng thư viện phần cứng **LEDC** (có sẵn trên Arduino ESP32 Core 3.x) để xuất xung PWM điều khiển Servo:
 
