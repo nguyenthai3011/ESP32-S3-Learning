@@ -106,13 +106,9 @@ Kết quả xấp xỉ 1.65V.
 
 **Câu hỏi:**
 
-[ĐIỀN: Giải thích tại sao khi ADC tăng thì điện áp tính được cũng tăng.]
-
 - Khi điện áp ở chân giữa của biến trở tăng so với GND, ADC thường tạo ra mã số lớn hơn để biểu diễn mức điện áp cao hơn. Vì vậy, giá trị điện áp suy ra cũng tăng. Trên ESP32-S3, quan hệ này không hoàn toàn tuyến tính; dùng analogReadMilliVolts() để đọc điện áp theo millivolt thay vì tự quy đổi mã ADC theo tỉ lệ tuyến tính đơn giản.
 
 ### 4.5. PWM là gì?
-
-[ĐIỀN: PWM là gì? Duty Cycle có ý nghĩa như thế nào?]
 
 - PWM (điều chế độ rộng xung) là cách tạo tín hiệu bật/tắt rất nhanh để điều khiển công suất trung bình, chẳng hạn làm LED trông sáng mờ hơn hoặc sáng hơn.
 - Duty Cycle là phần trăm thời gian tín hiệu ở mức bật trong mỗi chu kỳ. Ví dụ, duty cycle 25% nghĩa là tín hiệu bật trong một phần tư chu kỳ; 75% nghĩa là bật lâu hơn nên tải thường nhận công suất trung bình lớn hơn. Với LED, duty cycle cao hơn thường làm LED sáng hơn.
@@ -132,8 +128,6 @@ Duty Cycle = (TON / T) × 100%
 ## 5. CHƯƠNG TRÌNH ĐIỀU KHIỂN
 
 File chương trình: `main.cpp`
-
-[ĐIỀN: Giải thích chức năng chính của chương trình.]
 
 - Chương trình đọc điện áp từ chân giữa của biến trở tại GPIO1 khoảng mỗi 100 ms. Mỗi lần đọc, chương trình lấy trung bình 10 mẫu ADC và 10 mẫu điện áp, rồi ánh xạ giá trị ADC sang mức PWM từ 0 đến 255 để điều chỉnh độ sáng LED ở GPIO4. Các giá trị ADC, điện áp (mV) và PWM được in ra Serial Monitor ở tốc độ 115200 baud.
 - Nói ngắn gọn: xoay biến trở để thay đổi điện áp đọc được, từ đó thay đổi độ sáng LED.
