@@ -1,1 +1,1 @@
-Learn Embebded & IoT with https://app.cirkitdesigner.com/
+Embebded & IoT with https://app.cirkitdesigner.com/
