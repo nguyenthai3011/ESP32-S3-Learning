@@ -1,0 +1,1 @@
+Kiểm tra esp32-S3 có tìm thấy 2 thiết bị I2C không.
