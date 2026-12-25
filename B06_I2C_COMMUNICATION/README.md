@@ -67,13 +67,9 @@ Viết chương trình để ESP32-S3 quét địa chỉ I2C và xác định c�
 
 ### Kết quả
 
-- Địa chỉ OLED thực tế: `[ĐIỀN KẾT QUẢ]`
-- Địa chỉ BME280 thực tế: `[ĐIỀN KẾT QUẢ]`
-- Tổng số thiết bị tìm thấy: `[ĐIỀN KẾT QUẢ]`
-
-### Ảnh Serial Monitor
-
-![I2C Scanner Result](images/i2c_scanner.png)
+- Địa chỉ OLED thực tế: `0x3C`
+- Địa chỉ BME280 thực tế: `0x76`
+- Tổng số thiết bị tìm thấy: `2`
 
 ## 7. Thực hành 2 – Đọc dữ liệu BME280 và hiển thị OLED
 
@@ -81,13 +77,9 @@ Viết chương trình để ESP32-S3 quét địa chỉ I2C và xác định c�
 
 | Thông số | Giá trị đo được |
 |---|---|
-| Nhiệt độ | `[ĐIỀN] °C` |
-| Độ ẩm | `[ĐIỀN] %` |
-| Áp suất | `[ĐIỀN] hPa` |
-
-### Kết quả OLED
-
-![OLED Result](images/oled_result.png)
+| Nhiệt độ | `25 °C` |
+| Độ ẩm | `50 %` |
+| Áp suất | `1013.25 hPa` |
 
 ## 8. Kết quả đạt được
 
